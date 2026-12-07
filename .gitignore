@@ -1,0 +1,5 @@
+gerber
+production
+*bak
+*-backups
+*.lck

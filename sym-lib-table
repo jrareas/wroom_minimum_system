@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "wroom_minimum_system-cache") (type "Legacy") (uri "/Users/jareas/Nextcloud/KiCad/esp32/wroom_minimum_system/wroom_minimum_system/wroom_minimum_system-cache.lib") (options "") (descr "Legacy project cache library"))
+)
