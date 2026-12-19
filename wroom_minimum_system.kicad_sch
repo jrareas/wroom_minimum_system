@@ -5,6 +5,7 @@
 	(uuid "92dfc438-7653-4dfe-bba3-6c9607a4b495")
 	(paper "A4")
 	(title_block
+		(title "ESP32 Wroom Minimum System")
 		(rev "V1.1")
 	)
 	(lib_symbols
