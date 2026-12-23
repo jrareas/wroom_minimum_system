@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "ESP32 Wroom Minimum System")
-		(rev "V1.1")
+		(rev "V1.2")
 	)
 	(lib_symbols
 		(symbol "Connector:Conn_01x04_Pin"
@@ -272,7 +272,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:Conn_01x13_Pin"
+		(symbol "Connector:Conn_01x14_Pin"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -292,8 +292,8 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x13_Pin"
-				(at 0 -17.78 0)
+			(property "Value" "Conn_01x14_Pin"
+				(at 0 -20.32 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -324,7 +324,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x13, script generated"
+			(property "Description" "Generic connector, single row, 01x14, script generated"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -367,7 +367,7 @@
 					)
 				)
 			)
-			(symbol "Conn_01x13_Pin_1_1"
+			(symbol "Conn_01x14_Pin_1_1"
 				(rectangle
 					(start 0.8636 15.367)
 					(end 0 15.113)
@@ -503,6 +503,17 @@
 				(rectangle
 					(start 0.8636 -15.113)
 					(end 0 -15.367)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -17.653)
+					(end 0 -17.907)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -658,6 +669,18 @@
 				(polyline
 					(pts
 						(xy 1.27 -15.24) (xy 0.8636 -15.24)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -17.78) (xy 0.8636 -17.78)
 					)
 					(stroke
 						(width 0.1524)
@@ -901,10 +924,28 @@
 						)
 					)
 				)
+				(pin passive line
+					(at 5.08 -17.78 180)
+					(length 3.81)
+					(name "Pin_14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:USB_C_Plug_USB2.0"
+		(symbol "Connector:USB_C_Receptacle_USB2.0_14P"
 			(pin_names
 				(offset 1.016)
 			)
@@ -913,26 +954,24 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "P"
-				(at -10.16 19.05 0)
+			(property "Reference" "J"
+				(at 0 22.225 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
-			(property "Value" "USB_C_Plug_USB2.0"
-				(at 12.7 19.05 0)
+			(property "Value" "USB_C_Receptacle_USB2.0_14P"
+				(at 0 19.685 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
 				)
 			)
 			(property "Footprint" ""
@@ -957,7 +996,7 @@
 					)
 				)
 			)
-			(property "Description" "USB 2.0-only Type-C Plug connector"
+			(property "Description" "USB 2.0-only 14P Type-C Receptacle connector"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -979,7 +1018,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "USB*C*Plug*"
+			(property "ki_fp_filters" "USB*C*Receptacle*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -990,7 +1029,7 @@
 					)
 				)
 			)
-			(symbol "USB_C_Plug_USB2.0_0_0"
+			(symbol "USB_C_Receptacle_USB2.0_14P_0_0"
 				(rectangle
 					(start -0.254 -17.78)
 					(end 0.254 -16.764)
@@ -1047,6 +1086,17 @@
 					)
 				)
 				(rectangle
+					(start 10.16 0.254)
+					(end 9.144 -0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
 					(start 10.16 -2.286)
 					(end 9.144 -2.794)
 					(stroke
@@ -1057,8 +1107,19 @@
 						(type none)
 					)
 				)
+				(rectangle
+					(start 10.16 -4.826)
+					(end 9.144 -5.334)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 			)
-			(symbol "USB_C_Plug_USB2.0_0_1"
+			(symbol "USB_C_Receptacle_USB2.0_14P_0_1"
 				(rectangle
 					(start -10.16 17.78)
 					(end 10.16 -17.78)
@@ -1259,7 +1320,7 @@
 					)
 				)
 			)
-			(symbol "USB_C_Plug_USB2.0_1_1"
+			(symbol "USB_C_Receptacle_USB2.0_14P_1_1"
 				(pin passive line
 					(at 0 -22.86 90)
 					(length 5.08)
@@ -1299,7 +1360,7 @@
 				(pin bidirectional line
 					(at 15.24 10.16 180)
 					(length 5.08)
-					(name "CC"
+					(name "CC1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1429,7 +1490,7 @@
 				(pin bidirectional line
 					(at 15.24 7.62 180)
 					(length 5.08)
-					(name "VCONN"
+					(name "CC2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1437,6 +1498,42 @@
 						)
 					)
 					(number "B5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -5.08 180)
+					(length 5.08)
+					(name "D+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 0 180)
+					(length 5.08)
+					(name "D-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B7"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4422,6 +4519,12 @@
 		(uuid "50002da6-26b3-4f41-b8da-e6821b5bff21")
 	)
 	(junction
+		(at 55.88 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5718f213-4bd5-41b8-9127-12da09f800c5")
+	)
+	(junction
 		(at 31.75 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4493,6 +4596,16 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 147.32) (xy 55.88 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08d229b3-bb5c-4ec1-a29e-0eb74a038b69")
+	)
+	(wire
+		(pts
 			(xy 240.03 33.02) (xy 242.57 33.02)
 		)
 		(stroke
@@ -4530,6 +4643,16 @@
 			(type default)
 		)
 		(uuid "1e90e4b8-b3c5-455f-b61d-121f2b8d52d7")
+	)
+	(wire
+		(pts
+			(xy 55.88 121.92) (xy 55.88 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "221973c4-b4a0-4405-a3b9-f82034727abd")
 	)
 	(wire
 		(pts
@@ -4600,6 +4723,16 @@
 			(type default)
 		)
 		(uuid "4a905e5b-5d8d-4c65-b6ec-9fae9b46f0c1")
+	)
+	(wire
+		(pts
+			(xy 46.99 110.49) (xy 60.96 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d81b36d-531e-44a8-9299-e6b96225c3ae")
 	)
 	(wire
 		(pts
@@ -4723,6 +4856,16 @@
 	)
 	(wire
 		(pts
+			(xy 55.88 147.32) (xy 31.75 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77010181-f48f-41fd-9c1b-627e201641d4")
+	)
+	(wire
+		(pts
 			(xy 31.75 67.31) (xy 31.75 72.39)
 		)
 		(stroke
@@ -4750,6 +4893,16 @@
 			(type default)
 		)
 		(uuid "7e41a2fc-50e8-4de2-a6ac-59da1333c119")
+	)
+	(wire
+		(pts
+			(xy 46.99 113.03) (xy 55.88 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7eab7b25-f719-4094-a3c0-e6e53d26591e")
 	)
 	(wire
 		(pts
@@ -4923,6 +5076,26 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 125.73) (xy 60.96 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afa0a466-c17a-4afd-ba51-1fc891241521")
+	)
+	(wire
+		(pts
+			(xy 55.88 113.03) (xy 55.88 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b08d990f-12b7-4d7b-8e64-03492844d42a")
+	)
+	(wire
+		(pts
 			(xy 71.12 46.99) (xy 71.12 57.15)
 		)
 		(stroke
@@ -5020,6 +5193,16 @@
 			(type default)
 		)
 		(uuid "cd65d7da-5192-4ff9-a017-395acee08196")
+	)
+	(wire
+		(pts
+			(xy 60.96 110.49) (xy 60.96 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf9ddd87-dcb1-46a9-a360-774afe0a977a")
 	)
 	(wire
 		(pts
@@ -7802,6 +7985,122 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x14_Pin")
+		(at 148.59 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2199cd6d-c1ed-4aa7-929e-c2b462c56a1d")
+		(property "Reference" "J3"
+			(at 149.225 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x14_Pin"
+			(at 149.225 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x14_P2.54mm_Vertical"
+			(at 148.59 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x14, script generated"
+			(at 148.59 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "11"
+			(uuid "5c3b1366-e368-4de5-aad0-460523fafb35")
+		)
+		(pin "2"
+			(uuid "fd5d9a13-201d-4385-8e91-8f3463ca405b")
+		)
+		(pin "3"
+			(uuid "beb4644b-4a6e-431c-b8eb-8b070118d814")
+		)
+		(pin "4"
+			(uuid "65520c8c-d5f6-4042-a4a1-bd90275e338b")
+		)
+		(pin "9"
+			(uuid "6a01ac8d-2269-41ad-93bd-b7ed3772e7cb")
+		)
+		(pin "12"
+			(uuid "46b51295-21a0-47da-b821-d4e7875076cb")
+		)
+		(pin "13"
+			(uuid "6ae7fba3-b450-4009-a435-a92ee100783c")
+		)
+		(pin "5"
+			(uuid "48bbc6c9-d1cb-4759-be8b-e5a207fedd73")
+		)
+		(pin "7"
+			(uuid "45248493-fd69-4e67-8f8f-b0f282202a78")
+		)
+		(pin "8"
+			(uuid "1f97dcd6-6938-4fb6-8614-524fdb5bfa94")
+		)
+		(pin "6"
+			(uuid "c9c1640c-51b9-4284-96ee-9edc7679c3c7")
+		)
+		(pin "1"
+			(uuid "2b47b7e3-a31e-4cfc-a719-4a2bfb626d28")
+		)
+		(pin "10"
+			(uuid "ceb8f8f7-930b-49ff-8958-16ce70a2d336")
+		)
+		(pin "14"
+			(uuid "11b693de-5b8f-4d38-b22b-9a8287c4bcf3")
+		)
+		(instances
+			(project "wroom_minimum_system"
+				(path "/92dfc438-7653-4dfe-bba3-6c9607a4b495"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 207.01 97.79 0)
 		(unit 1)
@@ -7872,119 +8171,6 @@
 			(project "wroom_minimum_system"
 				(path "/92dfc438-7653-4dfe-bba3-6c9607a4b495"
 					(reference "#PWR014")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:USB_C_Plug_USB2.0")
-		(at 31.75 120.65 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "28a3a74e-089b-403c-96db-8661d24dd776")
-		(property "Reference" "P1"
-			(at 31.75 97.79 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "USB_C_Plug_USB2.0"
-			(at 31.75 100.33 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
-			(at 35.56 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
-			(at 35.56 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "USB 2.0-only Type-C Plug connector"
-			(at 31.75 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "A1"
-			(uuid "221f096e-806a-4304-a741-3cb0b2ad89f8")
-		)
-		(pin "A4"
-			(uuid "cb50ca98-59f3-4dab-9273-ca232f12b917")
-		)
-		(pin "A7"
-			(uuid "94424e4b-67b4-4d93-8c79-37ebf646e3cd")
-		)
-		(pin "B12"
-			(uuid "3cc5ef09-bd92-41fc-8a29-9de283afe747")
-		)
-		(pin "A5"
-			(uuid "f4cb2553-46c1-4224-9706-3bdc5620a74e")
-		)
-		(pin "A6"
-			(uuid "30fe8a0a-8cc9-40b1-8904-19f4ae2170f8")
-		)
-		(pin "A9"
-			(uuid "d699f5af-57ba-44f6-9023-bdb9273ca02c")
-		)
-		(pin "B4"
-			(uuid "b7cfd41d-db44-4c70-bf8a-dd81133e0afb")
-		)
-		(pin "B1"
-			(uuid "1f4dd1d4-b545-4f95-9d07-850df56cc11b")
-		)
-		(pin "B5"
-			(uuid "628da3df-4890-4d8e-8974-802f6189a178")
-		)
-		(pin "A12"
-			(uuid "2ace5873-6188-468e-940d-2e12633b360b")
-		)
-		(pin "B9"
-			(uuid "30f332fc-0aa3-40e4-b215-6db357ff447b")
-		)
-		(pin "SH"
-			(uuid "d7e990ca-5312-4dd4-b191-fda5b40eab97")
-		)
-		(instances
-			(project "wroom_minimum_system"
-				(path "/92dfc438-7653-4dfe-bba3-6c9607a4b495"
-					(reference "P1")
 					(unit 1)
 				)
 			)
@@ -8459,6 +8645,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small")
+		(at 55.88 119.38 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5a1eedd1-21d1-4f34-911f-3aa00f9b3536")
+		(property "Reference" "R7"
+			(at 54.3814 120.5484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5.1k"
+			(at 54.3814 118.237 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 55.88 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 55.88 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 55.88 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "19f6a277-de72-4ce9-ad76-a0e39b55e7f2")
+		)
+		(pin "2"
+			(uuid "16dbdd7b-741c-4062-af12-dd01235d269f")
+		)
+		(instances
+			(project "wroom_minimum_system"
+				(path "/92dfc438-7653-4dfe-bba3-6c9607a4b495"
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 259.08 87.63 0)
 		(unit 1)
@@ -8529,119 +8795,6 @@
 			(project "wroom_minimum_system"
 				(path "/92dfc438-7653-4dfe-bba3-6c9607a4b495"
 					(reference "#PWR019")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x13_Pin")
-		(at 148.59 139.7 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "63e00820-d7a0-4926-b62a-11eae67662f2")
-		(property "Reference" "J1"
-			(at 149.225 119.38 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x13_Pin"
-			(at 149.225 121.92 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x13_P2.54mm_Vertical"
-			(at 148.59 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 148.59 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x13, script generated"
-			(at 148.59 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "13"
-			(uuid "d9374ddf-3144-487e-ac22-2a6a631b4108")
-		)
-		(pin "2"
-			(uuid "2412240a-5e8d-47e7-962f-644763508576")
-		)
-		(pin "1"
-			(uuid "42226956-e76d-4941-b870-c7dff2d42efe")
-		)
-		(pin "3"
-			(uuid "b769e605-a9d3-4a0e-8d78-15ae5ee74bca")
-		)
-		(pin "11"
-			(uuid "0c5da42b-a8d4-44b1-b949-ab9f3b69bc73")
-		)
-		(pin "10"
-			(uuid "f37f3f5d-fb4a-4ba2-8e68-781ed3a3e160")
-		)
-		(pin "8"
-			(uuid "7232bd95-2b5a-4974-98b1-3941ef1a113d")
-		)
-		(pin "9"
-			(uuid "87dd1ac7-aeef-4218-a228-e82969471ea6")
-		)
-		(pin "12"
-			(uuid "a45b336a-3c10-4afb-9c4a-ae0f5c88dca3")
-		)
-		(pin "6"
-			(uuid "3fab10e3-352c-431b-858a-60c5faca5763")
-		)
-		(pin "7"
-			(uuid "ec203fef-84c8-4a1f-8cf3-db3f70c84ef2")
-		)
-		(pin "5"
-			(uuid "91f0751d-d251-41fa-90a0-6ceb425d4045")
-		)
-		(pin "4"
-			(uuid "86553941-58de-40e2-99dc-46b5e586ce24")
-		)
-		(instances
-			(project "wroom_minimum_system"
-				(path "/92dfc438-7653-4dfe-bba3-6c9607a4b495"
-					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -9644,7 +9797,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 153.67 154.94 270)
+		(at 153.67 157.48 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9654,7 +9807,7 @@
 		(dnp no)
 		(uuid "a7d12334-b771-40e3-8628-a17c434f5317")
 		(property "Reference" "#PWR03"
-			(at 149.86 154.94 0)
+			(at 149.86 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9665,7 +9818,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 153.924 157.988 90)
+			(at 157.226 157.48 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9676,7 +9829,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 153.67 154.94 0)
+			(at 153.67 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9687,7 +9840,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 153.67 154.94 0)
+			(at 153.67 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9698,7 +9851,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 153.67 154.94 0)
+			(at 153.67 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10127,6 +10280,82 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 153.67 154.94 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d56b4491-4a30-4640-b69b-a052b1aa310e")
+		(property "Reference" "#PWR023"
+			(at 149.86 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 159.258 155.194 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 153.67 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 153.67 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a929a6b0-ab7b-4eb8-b105-36b531277859")
+		)
+		(instances
+			(project "wroom_minimum_system"
+				(path "/92dfc438-7653-4dfe-bba3-6c9607a4b495"
+					(reference "#PWR023")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "TPS63802DLAR:TPS63802DLAR")
 		(at 55.88 67.31 0)
 		(unit 1)
@@ -10330,6 +10559,125 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:USB_C_Receptacle_USB2.0_14P")
+		(at 31.75 120.65 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dbb5ef0d-e04c-49be-a654-c4b8633fd3c7")
+		(property "Reference" "J2"
+			(at 31.75 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "USB_C_Receptacle_USB2.0_14P"
+			(at 31.75 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_G-Switch_GT-USB-7010ASV"
+			(at 35.56 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
+			(at 35.56 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "USB 2.0-only 14P Type-C Receptacle connector"
+			(at 31.75 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B6"
+			(uuid "bf34f75f-b7c0-4925-9eaf-2c6eb09b270b")
+		)
+		(pin "B12"
+			(uuid "eeba0c00-6dc3-4fc6-87aa-a8419a23413f")
+		)
+		(pin "SH"
+			(uuid "31847dc0-4ffb-40df-bad2-1865044dc398")
+		)
+		(pin "B9"
+			(uuid "711e6b41-0aa5-46f4-b8a5-5a1a43765edb")
+		)
+		(pin "B7"
+			(uuid "7905ec15-d55e-4ee6-baf1-b4571a4395e4")
+		)
+		(pin "B5"
+			(uuid "ba065878-9045-4b20-abff-ac6985a190d3")
+		)
+		(pin "B4"
+			(uuid "46030a3e-1a1a-4ee6-8413-5d049333e90b")
+		)
+		(pin "B1"
+			(uuid "f18c19b0-e66f-4599-9696-4e0668a39308")
+		)
+		(pin "A9"
+			(uuid "d2a2dd79-cb6e-423d-b505-f98f5e8eb1f0")
+		)
+		(pin "A12"
+			(uuid "09dfbe7e-048f-4692-841d-7788ff6e46fe")
+		)
+		(pin "A6"
+			(uuid "201b8835-48ee-4e3e-a956-2b40a76cf410")
+		)
+		(pin "A7"
+			(uuid "79be94d3-a567-4f7a-b28c-95b930d6bf2c")
+		)
+		(pin "A4"
+			(uuid "43167162-e03a-484f-9996-f664a2a57993")
+		)
+		(pin "A5"
+			(uuid "9970ee24-3ffc-4dda-acb8-a759dbcbbed4")
+		)
+		(pin "A1"
+			(uuid "d18ca494-1984-4547-9868-d2e95e0c0c7f")
+		)
+		(instances
+			(project "wroom_minimum_system"
+				(path "/92dfc438-7653-4dfe-bba3-6c9607a4b495"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 165.1 85.09 270)
 		(unit 1)
@@ -10481,6 +10829,86 @@
 			(project "wroom_minimum_system"
 				(path "/92dfc438-7653-4dfe-bba3-6c9607a4b495"
 					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 60.96 123.19 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "faee656a-e120-4ea9-b17a-5dc6275efda6")
+		(property "Reference" "R8"
+			(at 59.4614 124.3584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5.1k"
+			(at 59.4614 122.047 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 60.96 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 60.96 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "436543cc-1cb3-40f0-a819-49e0803ccc53")
+		)
+		(pin "2"
+			(uuid "d0903493-d704-4a87-8055-7355e17158e5")
+		)
+		(instances
+			(project "wroom_minimum_system"
+				(path "/92dfc438-7653-4dfe-bba3-6c9607a4b495"
+					(reference "R8")
 					(unit 1)
 				)
 			)
